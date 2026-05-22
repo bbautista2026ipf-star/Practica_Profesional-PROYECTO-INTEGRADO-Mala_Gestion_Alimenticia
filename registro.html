@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/style/registro.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html">
+        <img
+          src="assets/img/NutraShift.png"
+          alt="logo-NutraShift"
+          width="30%"
+        />
+      </a>
+      <a href="index.html">inicio</a>
+    </header>
+    <main>
+      <form id="formulario">
+        <div class="mb-3">
+          <br />
+          <h3>Formulario de Diario de Comida</h3>
+          <hr />
+          <label for="fecha">1.Fecha del diario de comida</label>
+          <input type="text" placeholder="MM/DD/YY" />
+          <br /><br />
+          <label for="formFile" class="form-label"
+            >2. ¿Qué tipo de comida consumió hoy?</label
+          >
+          <select name="comida" id="comida">
+            <option value="seleccione" disabled selected>
+              Seleccione una opción
+            </option>
+            <option value="colacion">Colacion</option>
+            <option value="desayuno">Desayuno</option>
+            <option value="almuerzo">Almuerzo</option>
+            <option value="merienda">Merienda</option>
+            <option value="cena">Cena</option>
+          </select>
+        </div>
+        <br />
+        <label for="descripcion">3. Describa su comida</label><br />
+        <textarea
+          name="descripcion"
+          id="descripcion"
+          placeholder="mi comida"
+        ></textarea>
+        <br />
+        <label for="calificacion"
+          >4. En una escala del 1 al 10, ¿cómo calificaría la calidad
+          nutricional de su comida hoy?</label
+        >
+        <br />
+        <label for="actividad"
+          >5. ¿Realizó alguna actividad física hoy? (Ejercicio, Deporte)</label
+        >
+        <br />
+        <label for="comentario">6. Comentarios adicionales o notas sobre</label
+        ><br />
+        <textarea
+          name="comentario"
+          id="comentario"
+          placeholder="agregue aqui su comentario adicional"
+        ></textarea>
+        <br />
+        <button class="button" type="submit">Enivar Formulario</button>
+      </form>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
